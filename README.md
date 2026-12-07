@@ -10,10 +10,6 @@ Montar uma versão inicial de um processo de **build e teste automáticos** util
 2. Fontes dos métodos (utilizados como exemplos para os builds);
 3. Link do projeto no **GitHub**.
 
-## Data de Entrega
-
-Até o dia **18/03/2022**.
-
 ---
 
 ## O que fazer
