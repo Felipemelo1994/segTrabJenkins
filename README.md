@@ -4,7 +4,7 @@
 
 Montar uma versão inicial de um processo de **build e teste automáticos** utilizando o **Jenkins** integrado com o **GitHub**.
 
-## Entregáveis
+## Tenho que entregar
 
 1. Uma apresentação do **Google Presentation** com vídeos anexos (indicados abaixo);
 2. Fontes dos métodos (utilizados como exemplos para os builds);
@@ -12,7 +12,7 @@ Montar uma versão inicial de um processo de **build e teste automáticos** util
 
 ---
 
-## O que fazer
+## Trilha
 
 1. Configurar uma máquina local com o Jenkins e integrá-lo com um projeto pessoal no GitHub.
 2. Criar um fonte em Java (ou qualquer linguagem da preferência do aluno) com 2 métodos simples (por exemplo, conversão de temperatura de Fahrenheit (F) para Celsius (C) e outro de F para C).
